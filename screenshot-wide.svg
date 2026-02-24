@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#f1f5f9"/>
+  <rect width="1280" height="80" fill="url(#bg)"/>
+  <text x="30" y="50" font-family="Arial" font-size="28" font-weight="bold" fill="white">📊 Gestion des Vendeurs Mobiles</text>
+  <text x="30" y="70" font-family="Arial" font-size="14" fill="#93c5fd">Suivi des ventes, revenus et dettes clients</text>
+  <rect x="30" y="100" width="290" height="130" rx="15" fill="#059669"/>
+  <text x="50" y="140" font-family="Arial" font-size="14" fill="#d1fae5">Total des ventes</text>
+  <text x="50" y="180" font-family="Arial" font-size="28" font-weight="bold" fill="white">286,000 DA</text>
+  <text x="50" y="210" font-family="Arial" font-size="12" fill="#a7f3d0">7 opérations</text>
+  <rect x="340" y="100" width="290" height="130" rx="15" fill="#2563eb"/>
+  <text x="360" y="140" font-family="Arial" font-size="14" fill="#bfdbfe">Espèces</text>
+  <text x="360" y="180" font-family="Arial" font-size="28" font-weight="bold" fill="white">171,000 DA</text>
+  <rect x="650" y="100" width="290" height="130" rx="15" fill="#d97706"/>
+  <text x="670" y="140" font-family="Arial" font-size="14" fill="#fef3c7">Dettes en cours</text>
+  <text x="670" y="180" font-family="Arial" font-size="28" font-weight="bold" fill="white">102,000 DA</text>
+  <rect x="960" y="100" width="290" height="130" rx="15" fill="#0d9488"/>
+  <text x="980" y="140" font-family="Arial" font-size="14" fill="#ccfbf1">Montant encaissé</text>
+  <text x="980" y="180" font-family="Arial" font-size="28" font-weight="bold" fill="white">51,000 DA</text>
+  <rect x="30" y="250" width="600" height="440" rx="15" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="50" y="285" font-family="Arial" font-size="18" font-weight="bold" fill="#1e293b">Performance par vendeur</text>
+  <rect x="650" y="250" width="600" height="440" rx="15" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="670" y="285" font-family="Arial" font-size="18" font-weight="bold" fill="#1e293b">Ventes récentes</text>
+</svg>

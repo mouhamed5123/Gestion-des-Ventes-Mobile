@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <meta name="theme-color" content="#1e40af" />
+    <meta name="description" content="Application de gestion des vendeurs mobiles" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="GVM" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- WebView / AppsGeyser compatibility -->
+    <meta name="robots" content="index, follow" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />
+    <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="https://ui-avatars.com/api/?name=G+V+M&size=192&background=1e40af&color=ffffff&bold=true&font-size=0.33&format=png" />
+    <link rel="apple-touch-icon" sizes="512x512" href="https://ui-avatars.com/api/?name=G+V+M&size=512&background=1e40af&color=ffffff&bold=true&font-size=0.33&format=png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="https://ui-avatars.com/api/?name=G+V+M&size=192&background=1e40af&color=ffffff&bold=true&font-size=0.33&format=png" />
+    <title>Gestion des Vendeurs Mobiles</title>
+    <style>
+      /* Loading screen - shows before React loads */
+      #app-loader {
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #3b82f6 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 99999;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      #app-loader .loader-icon {
+        width: 80px; height: 80px;
+        background: white;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 40px;
+        margin-bottom: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        animation: pulse 1.5s ease-in-out infinite;
+      }
+      #app-loader .loader-text {
+        color: white;
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      #app-loader .loader-sub {
+        color: rgba(255,255,255,0.7);
+        font-size: 14px;
+      }
+      #app-loader .loader-bar {
+        width: 200px;
+        height: 4px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 4px;
+        margin-top: 20px;
+        overflow: hidden;
+      }
+      #app-loader .loader-bar-inner {
+        width: 40%;
+        height: 100%;
+        background: white;
+        border-radius: 4px;
+        animation: loading 1.2s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+      }
+      @keyframes loading {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(350%); }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Loading screen -->
+    <div id="app-loader">
+      <div class="loader-icon">📊</div>
+      <div class="loader-text">Gestion des Vendeurs Mobiles</div>
+      <div class="loader-sub">Chargement en cours...</div>
+      <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Remove loader when app is ready
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          var loader = document.getElementById('app-loader');
+          if (loader) {
+            loader.style.transition = 'opacity 0.3s';
+            loader.style.opacity = '0';
+            setTimeout(function() { loader.remove(); }, 300);
+          }
+        }, 500);
+      });
+      // Fallback: remove loader after 10 seconds max
+      setTimeout(function() {
+        var loader = document.getElementById('app-loader');
+        if (loader) loader.remove();
+      }, 10000);
+    </script>
+  </body>
+</html>

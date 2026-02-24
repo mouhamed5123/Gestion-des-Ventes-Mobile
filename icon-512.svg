@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="100" fill="url(#bg)"/>
+  <g transform="translate(256,270)">
+    <!-- Truck/delivery icon -->
+    <rect x="-130" y="-50" width="160" height="100" rx="15" fill="white" opacity="0.9"/>
+    <rect x="40" y="-25" width="80" height="75" rx="10" fill="white" opacity="0.7"/>
+    <polygon points="40,-25 120,-25 120,12 70,-25" fill="white" opacity="0.5"/>
+    <circle cx="-80" cy="60" r="22" fill="white"/>
+    <circle cx="-80" cy="60" r="11" fill="#1e40af"/>
+    <circle cx="80" cy="60" r="22" fill="white"/>
+    <circle cx="80" cy="60" r="11" fill="#1e40af"/>
+    <!-- Chart bars -->
+    <rect x="-120" y="-145" width="32" height="70" rx="8" fill="#34d399" opacity="0.9"/>
+    <rect x="-75" y="-175" width="32" height="100" rx="8" fill="#34d399"/>
+    <rect x="-30" y="-130" width="32" height="55" rx="8" fill="#34d399" opacity="0.8"/>
+    <!-- Dollar sign -->
+    <circle cx="95" cy="-110" r="48" fill="#fbbf24" opacity="0.9"/>
+    <text x="95" y="-95" text-anchor="middle" font-size="55" font-weight="bold" fill="#1e40af" font-family="Arial">$</text>
+  </g>
+</svg>
